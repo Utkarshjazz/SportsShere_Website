@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportSphere</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+html{
+    scroll-behavior: smooth;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">SportSphere</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+    </ul>
+
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Best Sports Equipment Store</h1>
+        <p>Buy Cricket, Football, Gym and Sports Products Online</p>
+        <button id="shop-now">Shop Now</button>
+    </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="products">
+    <h2>Featured Products</h2>
+
+    <div class="product-box">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=600">
+            <h3>Cricket Bat</h3>
+            <p>₹2,999</p>
+            <button class="add-to-cart" data-name="Cricket Bat" data-price="2999" data-image="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=600">Add to Cart</button>
+            <button class="buy-now" data-name="Cricket Bat" data-price="2999" data-image="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=600">Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600">
+            <h3>Football</h3>
+            <p>₹1,299</p>
+            <button class="add-to-cart" data-name="Football" data-price="1299" data-image="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600">Add to Cart</button>
+            <button class="buy-now" data-name="Football" data-price="1299" data-image="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600">Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+            <h3>Sports Shoes</h3>
+            <p>₹3,499</p>
+            <button class="add-to-cart" data-name="Sports Shoes" data-price="3499" data-image="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">Add to Cart</button>
+            <button class="buy-now" data-name="Sports Shoes" data-price="3499" data-image="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600">
+            <h3>Sports Jersey</h3>
+            <p>₹999</p>
+            <button class="add-to-cart" data-name="Sports Jersey" data-price="999" data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600">Add to Cart</button>
+            <button class="buy-now" data-name="Sports Jersey" data-price="999" data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600">Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Categories -->
+<section id="categories" class="categories">
+    <h2>Sports Categories</h2>
+
+    <div class="category-box">
+
+        <a class="card category-link" href="categories.html?category=cricket">
+            <img src="https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=600" alt="Cricket category">
+            <h3>Cricket</h3>
+        </a>
+
+        <a class="card category-link" href="categories.html?category=football">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600" alt="Football category">
+            <h3>Football</h3>
+        </a>
+
+        <a class="card category-link" href="categories.html?category=gym">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600" alt="Gym category">
+            <h3>Gym</h3>
+        </a>
+
+        <a class="card category-link" href="categories.html?category=shoes">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Shoes category">
+            <h3>Shoes</h3>
+        </a>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <p>Email: sportsphere@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+
+        <input id="contact-name" type="text" placeholder="Your Name">
+        <input id="contact-email" type="email" placeholder="Your Email">
+        <textarea id="contact-message" rows="5" placeholder="Your Message"></textarea>
+
+        <button id="contact-send">Send Message</button>
+    </div>
+</section>
+
+<script src="cart.js"></script>
+</body>
+</html>

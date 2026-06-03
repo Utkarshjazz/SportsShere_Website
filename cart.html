@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportSphere - Cart</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="cart-page">
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">SportSphere</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#categories">Categories</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+    </ul>
+
+</nav>
+
+<!-- Cart Section -->
+<section id="cart" class="cart">
+    <h2>Shopping Cart</h2>
+
+    <div class="cart-box" id="cart-box">
+        <!-- Items will be rendered here by cart.js -->
+        <div id="cart-items"></div>
+
+        <div class="cart-total" id="cart-total">Total: ₹0</div>
+
+        <button class="checkout-btn" id="go-checkout">Proceed to Checkout</button>
+
+    </div>
+</section>
+
+<script src="cart.js"></script>
+</body>
+</html>

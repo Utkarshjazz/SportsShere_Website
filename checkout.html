@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout - SportSphere</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>html{scroll-behavior:smooth}</style>
+</head>
+<body class="checkout-page">
+
+<nav class="navbar">
+  <div class="logo">SportSphere</div>
+  <ul class="nav-links">
+    <li><a href="index.html#home">Home</a></li>
+    <li><a href="index.html#products">Products</a></li>
+    <li><a href="index.html#categories">Categories</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+  </ul>
+</nav>
+
+<section class="checkout-section">
+  <h2>Checkout</h2>
+  <div class="checkout-box">
+    <div id="order-summary"></div>
+
+    <h3>Shipping details</h3>
+    <input id="order-name" type="text" placeholder="Your Full Name">
+    <input id="order-email" type="email" placeholder="Your Email">
+    <input id="order-address" type="text" placeholder="Address (optional)">
+
+    <button id="place-order">Place Order</button>
+  </div>
+</section>
+
+<script src="cart.js"></script>
+</body>
+</html>
